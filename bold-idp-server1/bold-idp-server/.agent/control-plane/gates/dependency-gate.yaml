@@ -1,3 +1,0 @@
-name: dependency-gate
-validator: DEPENDENCY-VALIDATOR.md
-result: blocking

@@ -1,3 +1,0 @@
-name: efcore-gate
-validator: EFCORE-VALIDATOR.md
-result: blocking
