@@ -1,1 +1,0 @@
-export { DocumentWorkspacePage } from './DocumentViewerPage';
