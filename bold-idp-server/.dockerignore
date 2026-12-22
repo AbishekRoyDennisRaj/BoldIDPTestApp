@@ -1,0 +1,27 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+.git/
+.agent/
+.agents/
+docs/
+openspec/
+tests/
+build/
+scripts/
+**/TestResults/
+# Uploaded documents from local runs must never be baked into an image.
+src/BoldIdp.Api/storage/
+# Development-only settings must not ship in the image.
+**/appsettings.Development.json
+**/appsettings.Local*.json
+# Environment files, deployment docs, CI file, markdown and local databases.
+.env*
+deploy/
+Jenkinsfile
+*.md
+*.db
+skills-lock.json
+.secrets-allowlist

@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.git/
+docs/
+openspec/
+*.tsbuildinfo
+# Harness and agent tooling: never part of the image build context.
+.agent/
+.agents/
+.codestudio/
+HarnessReferance/
+skills-lock.json
+.secrets-allowlist
+# Environment files (Vite would bake VITE_* values into the public bundle), CI/security tooling and working notes.
+.env*
+scripts/
+security/
+Jenkinsfile
+*.md
+
